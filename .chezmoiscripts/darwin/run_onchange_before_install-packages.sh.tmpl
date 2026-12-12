@@ -11,8 +11,10 @@ echo "Installing brew apps; failures will be ignored."
 # Ask for the administrator password upfront
 sudo -v
 
-# Keep-alive: update existing `sudo` time stamp until this script has finished
-while true; do sudo -n true; sleep 60; kill -0 "$$" || exit; done 2>/dev/null &
+# Keep-alive: update existing `sudo` time stamp without allocating a PTY
+while true; do sudo -n -v || exit; sleep 60; kill -0 "$$" || exit; done </dev/null >/dev/null 2>&1 &
+SUDO_KEEPALIVE_PID=$!
+trap 'kill "$SUDO_KEEPALIVE_PID" 2>/dev/null || true' EXIT
 
 brew bundle --file="{{ .chezmoi.sourceDir }}/dot_brewfile/Brewfile.local"
 
