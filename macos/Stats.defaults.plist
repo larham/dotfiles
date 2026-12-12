@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Battery_state</key>
+	<false/>
+	<key>Bluetooth_label_position</key>
+	<integer>1</integer>
+	<key>Bluetooth_stack_position</key>
+	<integer>0</integer>
+	<key>Bluetooth_state</key>
+	<true/>
+	<key>Bluetooth_widget</key>
+	<string>sensors,label</string>
+	<key>CPU_state</key>
+	<false/>
+	<key>Disk_state</key>
+	<false/>
+	<key>Network_state</key>
+	<false/>
+	<key>RAM_state</key>
+	<false/>
+	<key>ble_3c-a6-f6-ed-48-40</key>
+	<true/>
+	<key>ble_3c-a6-f6-ed-48-40_notification</key>
+	<string>0.15</string>
+	<key>ble_cc-c7-60-f1-7b-fd</key>
+	<true/>
+	<key>ble_cc-c7-60-f1-7b-fd_notification</key>
+	<string>0.15</string>
+	<key>setupProcess</key>
+	<true/>
+</dict>
+</plist>
