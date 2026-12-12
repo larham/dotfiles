@@ -1,0 +1,7 @@
+[
+    {
+        "key": "ctrl+alt+cmd+a",
+        "command": "git.stageAll",
+        "when": "!operationInProgress"
+    }
+]

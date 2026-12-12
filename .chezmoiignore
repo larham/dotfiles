@@ -8,11 +8,18 @@ macos/
 {{ if ne .chezmoi.os "darwin" }}
 .config/karabiner
 .hammerspoon
+Library
 {{ end }}
 
 {{ if ne .chezmoi.os "linux" }}
+.config/Code
 .hushlogin
 .local/share/fonts
+{{ end }}
+
+{{ if .headless }}
+.config/Code
+Library/Application Support/Code
 {{ end }}
 
 {{ if ne .chezmoi.os "windows" }}
